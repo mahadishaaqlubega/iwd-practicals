@@ -16,7 +16,7 @@ if not defined GUSER (
 )
 git add -A >> "%LOG%" 2>&1
 git status --short >> "%LOG%" 2>&1
-git commit -m "Add experiments 5 to 12: React, Flask and MongoDB intelligent web dashboard" >> "%LOG%" 2>&1
+git commit -m "Update experiments 5 to 12" >> "%LOG%" 2>&1
 git push origin main >> "%LOG%" 2>&1 || goto fail
 git log -1 --format="%%H %%an <%%ae>" >> "%LOG%" 2>&1
 echo DONE >> "%LOG%"

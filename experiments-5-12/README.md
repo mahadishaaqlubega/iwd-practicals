@@ -3,6 +3,10 @@
 Full-stack app: **React + Vite** frontend, **Flask** REST API, **MongoDB** database.
 Student: Lubega Mahad Ishaaq (92400198030), 01AL0501 Intelligent Web Designing.
 
+## Live demo
+- Website (Vercel): https://iwd-dashboard-lubega.vercel.app
+- API (Render): https://iwd-dashboard-api.onrender.com/api/health (free instance, the first request after a pause can take up to a minute)
+
 ## Features
 | Page | Experiment | What it does |
 |---|---|---|
