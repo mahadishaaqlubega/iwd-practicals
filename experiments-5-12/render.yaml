@@ -1,0 +1,17 @@
+# Render blueprint for the Flask API (Experiment 12)
+services:
+  - type: web
+    name: intelligent-dashboard-api
+    runtime: python
+    rootDir: experiments-5-12/backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    envVars:
+      - key: MONGO_URI
+        sync: false          # paste the MongoDB Atlas connection string in the Render dashboard
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DB_NAME
+        value: ai_fullstack
+      - key: FRONTEND_ORIGIN
+        sync: false          # the Vercel URL of the frontend
